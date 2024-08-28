@@ -12,7 +12,6 @@
 
 # Load starship
 #eval "$(starship init bash)"
-
 # Load starship prompt if starship is installed
 if  [ -x /usr/bin/starship ]; then
     __main() {
@@ -35,12 +34,14 @@ origen="/0/"
 destino="/run/media/d7/d7-backup/"
 RSYNC_OPTIONS="-aAXv --delete --exclude='.Trash-1000/' --exclude='*/node_modules'"
 
+# rsync -aAXv --delete --exclude='*/node_modules' /0/ /run/media/d7/d7-backup/
 alias backup="rsync $RSYNC_OPTIONS $origen $destino && echo -e '\nExternal SSD backup done!'"
 alias test-backup="rsync $RSYNC_OPTIONS --dry-run $origen $destino && echo -e '\nExternal SSD backup test done!'"
 alias test-backup-output="rsync $RSYNC_OPTIONS --dry-run $origen $destino > rsync_out.txt 2>&1"
 
+alias backup-MEGA="rsync -aAXvh --delete /0/Documents/D7-notes /0/Documents/David7ce-docs/bookmarks /0/Documents/David7ce-docs/software-list /0/Software/Config-files /home/d7/MEGA/MEGA/Documents/"
 
-# Bash aliases
+############ Bash aliases #############
 
 alias list-pkgs='pacman -Qq > arch-pkgs.txt && pacman -Qqm > aur-pkgs.txt && flatpak list --app --columns=application > flatpak-pkgs.txt'
 alias c='clear'
@@ -70,6 +71,7 @@ alias upd='/usr/bin/update'
 alias vdir='vdir --color=auto'
 alias wget='wget -c '
 
+# Test github
 alias pingme='ping -c64 github.com'
 alias traceme='traceroute github.com'
 
@@ -97,7 +99,6 @@ alias clrcache='sudo pacman -Scc'
 alias akring='sudo pacman -Sy archlinux-keyring --noconfirm'
 alias update='sudo pacman -Syu && yay -Syu && flatpak update'
 alias linstall='sudo pacman -U '
-
 
 # Package Info
 alias info='sudo pacman -Si '
@@ -176,7 +177,7 @@ alias lsc='compgen -c | sort -k1.1,1.1 -k1.2n,1.2 > list-commands.txt'
 #[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 
 # Created by `pipx` on 2024-06-29 00:20:01
-export PATH="$PATH:/home/d7/.local/bin"
-export LD_LIBRARY_PATH=$PWD/lib/Linux-x86_64/piper_phonemize/lib
+#export PATH="$PATH:/home/d7/.local/bin"
+#export LD_LIBRARY_PATH=$PWD/lib/Linux-x86_64/piper_phonemize/lib
 
 PATH=~/.console-ninja/.bin:$PATH
