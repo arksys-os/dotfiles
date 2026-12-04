@@ -4,3 +4,6 @@ uuid-devices.md
 .vscode/extensions/redhat.vscode-xml-0.27.1-linux-x64/
 .config/GIMP/PhotoGIMP-config_GIMP_2.10.zip
 .vscode/extensions/wallabyjs.console-ninja-1.0.330/out/astro.wasm
+
+# Installed VS Code extensions are machine state, not dotfiles
+.vscode/extensions/
