@@ -164,7 +164,7 @@ alias lsc='compgen -c | sort -k1.1,1.1 -k1.2n,1.2 > list-commands.txt'
 #[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 
 # Created by `pipx` on 2024-06-29 00:20:01
-#export PATH="$PATH:/home/d7/.local/bin"
+#export PATH="$PATH:$HOME/.local/bin"
 #export LD_LIBRARY_PATH=$PWD/lib/Linux-x86_64/piper_phonemize/lib
 
 PATH=~/.console-ninja/.bin:$PATH

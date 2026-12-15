@@ -60,7 +60,6 @@ LineSmoothingUseDelayDistance=true
 NumberOfLayersForNewImage=2
 OpenGLFilterMode=3
 PinnedFonts=Noto Sans
-ResourceDirectory=/home/d7/.local/share/krita
 ShowEraserOutlineWhilePainting=true
 ShowOutlineWhilePainting=true
 ShowRootLayer=false
@@ -278,8 +277,6 @@ zoomSteps=2
 
 [File Dialogs]
 DontUseNativeFileDialog=false
-OpenDocument=/home/d7/Downloads/export
-SaveAs=/home/d7/Downloads
 
 [GradientChooser]
 global/itemSize=medium
@@ -629,8 +626,6 @@ yPosition=16
 pinControls=true
 
 [RecentFiles]
-File1[$e]=/0/Pictures/Edits/image/inkscape-svg/x-twitter-mason.svg
-Name1=x-twitter-mason.svg
 maxRecentFileItems=100
 
 [SelectedTags]

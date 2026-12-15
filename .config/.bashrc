@@ -31,15 +31,15 @@ fi
 
 # Backup, Careful check destination path!!!
 origen="/0/"
-destino="/run/media/d7/d7-backup/"
+destino="/run/media/$USER/backup/"
 RSYNC_OPTIONS="-aAXv --delete --exclude='.Trash-1000/' --exclude='*/node_modules'"
 
-# rsync -aAXv --delete --exclude='*/node_modules' /0/ /run/media/d7/d7-backup/
+# rsync -aAXv --delete --exclude='*/node_modules' /0/ /run/media/$USER/backup/
 alias backup="rsync $RSYNC_OPTIONS $origen $destino && echo -e '\nExternal SSD backup done!'"
 alias test-backup="rsync $RSYNC_OPTIONS --dry-run $origen $destino && echo -e '\nExternal SSD backup test done!'"
 alias test-backup-output="rsync $RSYNC_OPTIONS --dry-run $origen $destino > rsync_out.txt 2>&1"
 
-alias backup-MEGA="rsync -aAXvh --delete /0/Documents/D7-notes /0/Documents/David7ce-docs/bookmarks /0/Documents/David7ce-docs/software-list /0/Software/Config-files /home/d7/MEGA/MEGA/Documents/"
+# alias backup-MEGA="rsync -aAXvh --delete <source-folders> <destination>/"
 
 ############ Bash aliases #############
 
@@ -177,7 +177,7 @@ alias lsc='compgen -c | sort -k1.1,1.1 -k1.2n,1.2 > list-commands.txt'
 #[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 
 # Created by `pipx` on 2024-06-29 00:20:01
-#export PATH="$PATH:/home/d7/.local/bin"
+#export PATH="$PATH:$HOME/.local/bin"
 #export LD_LIBRARY_PATH=$PWD/lib/Linux-x86_64/piper_phonemize/lib
 
 PATH=~/.console-ninja/.bin:$PATH
